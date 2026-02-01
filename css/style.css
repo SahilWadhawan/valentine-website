@@ -1,0 +1,197 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ---------- GLOBAL ---------- */
+body {
+  font-family: "Montserrat", sans-serif;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, #ffb3c6, transparent 40%),
+    radial-gradient(circle at bottom right, #ffd6e0, transparent 45%),
+    linear-gradient(135deg, #ff758c, #ff7eb3);
+  overflow: hidden;
+}
+
+/* ---------- FLOATING BACKGROUND EMOJIS ---------- */
+.hearts-container span {
+  position: absolute;
+  bottom: -40px;
+  animation: floatUp linear infinite;
+  user-select: none;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0;
+  }
+  10% { opacity: 1; }
+  100% {
+    transform: translateY(-120vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* ---------- TOP CHARACTERS ---------- */
+.top-container {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 38vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 50px;
+  padding-bottom: 20px;
+}
+
+.character {
+  filter: drop-shadow(0 12px 20px rgba(0,0,0,0.25));
+}
+
+.teddy { height: 85%; }
+.bao { height: 70%; }
+
+/* ---------- MAIN CONTENT ---------- */
+.main-content {
+  position: relative;
+  top: 40vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* ---------- QUESTION BOX ---------- */
+.question-box {
+  position: relative;
+  padding: 28px 40px;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  box-shadow:
+    0 0 25px rgba(255, 105, 135, 0.6),
+    0 0 45px rgba(255, 105, 135, 0.45);
+  margin-bottom: 40px;
+}
+
+/* Decorative emojis */
+.question-decor {
+  position: absolute;
+  font-size: 1.3rem;
+  opacity: 0.85;
+  animation: decorFloat 3s ease-in-out infinite;
+}
+
+.question-decor.left {
+  top: -18px;
+  left: -20px;
+}
+
+.question-decor.right {
+  bottom: -18px;
+  right: -20px;
+}
+
+@keyframes decorFloat {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+  100% { transform: translateY(0); }
+}
+
+/* Question text */
+.sparkle-text {
+  font-family: "Playfair Display", serif;
+  font-size: 2.35rem;
+  font-weight: 600;
+  color: white;
+  letter-spacing: 0.6px;
+  text-shadow:
+    0 0 10px rgba(255,255,255,0.6),
+    0 0 22px rgba(255,77,109,0.85),
+    0 0 40px rgba(255,77,109,0.7);
+}
+
+/* Sparkle star */
+.sparkle-star {
+  display: inline-block;
+  margin-left: 6px;
+  animation: starTwinkle 1.8s infinite ease-in-out;
+}
+
+@keyframes starTwinkle {
+  0% { opacity: 0.4; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.15); }
+  100% { opacity: 0.4; transform: scale(1); }
+}
+
+/* ---------- BUTTONS (FIXED ALIGNMENT) ---------- */
+.buttons-row {
+  width: 320px;
+  height: 60px;                /* 🔥 fixed row height */
+  position: relative;
+  margin-top: 10px;
+}
+
+/* Common button style */
+button {
+  width: 140px;
+  height: 55px;
+  border-radius: 35px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+  background-clip: padding-box;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+/* YES button – explicitly aligned to bottom */
+#yesBtn {
+  position: absolute;
+  left: 0;
+  bottom: 0;                  /* 🔥 aligns with NO */
+  background: linear-gradient(135deg, #ff4d6d, #ff758f);
+  color: white;
+  border: 2px solid rgba(255,255,255,0.9);
+  box-shadow:
+    0 10px 25px rgba(255, 77, 109, 0.45),
+    inset 0 0 0 1px rgba(255,255,255,0.25);
+}
+
+#yesBtn:hover {
+  transform: scale(1.07);
+  box-shadow:
+    0 14px 30px rgba(255, 77, 109, 0.65),
+    inset 0 0 0 1px rgba(255,255,255,0.35);
+}
+
+/* NO button – same baseline */
+#noBtn {
+  position: absolute;
+  right: 0;
+  bottom: 0;                  /* 🔥 SAME BASELINE */
+  background: linear-gradient(135deg, #ffffff, #ffe3ea);
+  color: #ff4d6d;
+  border: 2px solid rgba(255,77,109,0.85);
+  box-shadow:
+    0 10px 25px rgba(0,0,0,0.15),
+    inset 0 0 0 1px rgba(255,77,109,0.25);
+}
+
+/* ---------- SHY TEXT ---------- */
+.shy-box {
+  margin-top: 60px;
+  padding: 12px 22px;
+  background: rgba(255, 255, 255, 0.22);
+  border-radius: 14px;
+  color: white;
+  font-size: 0.95rem;
+  font-weight: 500;
+  box-shadow:
+    0 8px 20px rgba(0,0,0,0.15),
+    inset 0 0 0 1px rgba(255,255,255,0.35);
+  backdrop-filter: blur(6px);
+}

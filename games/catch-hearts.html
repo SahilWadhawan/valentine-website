@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Catch the Hearts 💖</title>
+  <link rel="stylesheet" href="catch-hearts.css">
+</head>
+<body>
+
+<h1>Catch the Hearts for Sahil 💖</h1>
+<p class="subtitle">Move your mouse to catch the hearts</p>
+
+<div class="hud">
+  <div class="lives" id="lives"></div>
+  <div class="score">Hearts Caught: <span id="score">0</span></div>
+</div>
+
+<div id="game">
+  <div id="basket">🧺</div>
+</div>
+
+<div class="game-over" id="gameOver">
+  <div class="game-over-box">
+    <p>Game Over</p>
+    <p>You caught <span id="finalScore"></span> hearts 💖</p>
+    <button id="retryBtn">Try Again</button>
+  </div>
+</div>
+
+<script src="catch-hearts.js"></script>
+</body>
+</html>

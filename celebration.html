@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>She Said YES 💖</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/celebration.css"/>
+</head>
+<body>
+
+  <canvas id="confetti"></canvas>
+
+  <div class="celebration-layout">
+
+    <!-- LEFT: Countdown -->
+    <div class="side-panel left">
+      <h2>Counting down to our Valentine 💘</h2>
+      <div class="timer">
+        <div><span id="days">--</span><label>Days</label></div>
+        <div><span id="hours">--</span><label>Hours</label></div>
+        <div><span id="minutes">--</span><label>Minutes</label></div>
+      </div>
+    </div>
+
+    <!-- CENTER: Photo -->
+    <div class="center-panel">
+      <h1>She said YES!!! ❤️</h1>
+      <img src="assets/couple.jpg" class="couple-img"/>
+      <p>Best Valentine ever 💖</p>
+    </div>
+
+    <!-- RIGHT: Games -->
+    <div class="side-panel right">
+      <h2>Until then…<br/>a cute game for you 🎮💞</h2>
+
+      <button class="game-btn" onclick="openGame('games/catch-hearts.html')">
+        💖 Catch the Hearts for Sahil
+      </button>
+
+      <button class="game-btn" onclick="openGame('games/memory-game.html')">
+        🧠 Find Sahil’s Heart
+      </button>
+    </div>
+
+  </div>
+
+  <script src="js/celebration.js"></script>
+</body>
+</html>

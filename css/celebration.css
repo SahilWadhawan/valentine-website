@@ -1,0 +1,116 @@
+body {
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;
+  background: radial-gradient(circle, #ff758c, #ff7eb3);
+  font-family: "Montserrat", sans-serif;
+  color: white; /* 🔥 base text color */
+}
+
+canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* MAIN LAYOUT */
+.celebration-layout {
+  position: relative;
+  z-index: 2;
+  height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr 1fr;
+  align-items: center;
+  padding: 20px 40px 40px;
+  color: white; /* 🔥 ensure white text */
+}
+
+/* CENTER PANEL */
+.center-panel {
+  text-align: center;
+  transform: translateY(-20px);
+  color: white;
+}
+
+.center-panel h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 2.6rem;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.center-panel p {
+  margin-top: 8px;
+  color: white;
+}
+
+.couple-img {
+  width: 260px;
+  margin: 15px 0;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(255,255,255,0.7);
+}
+
+/* SIDE PANELS */
+.side-panel {
+  background: rgba(255,255,255,0.18);
+  backdrop-filter: blur(10px);
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 0 30px rgba(255,255,255,0.25);
+  transform: translateY(-15px);
+  color: white;
+}
+
+.side-panel h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 1.35rem;
+  margin-bottom: 18px;
+  color: white;
+}
+
+/* COUNTDOWN TIMER */
+.timer {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  color: white;
+}
+
+.timer div {
+  flex: 1;
+}
+
+.timer span {
+  font-size: 2.1rem;
+  font-weight: 600;
+  display: block;
+  color: white;
+}
+
+.timer label {
+  font-size: 0.85rem;
+  opacity: 0.9;
+  color: white;
+}
+
+/* GAME BUTTONS (text stays pink by design) */
+.game-btn {
+  width: 100%;
+  margin-top: 14px;
+  padding: 13px;
+  border-radius: 30px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  background: linear-gradient(135deg, #fff, #ffe3ea);
+  color: #ff4d6d; /* intentional contrast */
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.game-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 14px 30px rgba(0,0,0,0.25);
+}

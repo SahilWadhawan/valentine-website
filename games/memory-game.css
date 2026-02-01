@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+  background: radial-gradient(circle, #ff758c, #ff7eb3);
+  font-family: "Montserrat", sans-serif;
+  text-align: center;
+  color: white;
+  overflow: hidden;
+}
+
+h1 {
+  margin-top: 15px;
+  font-family: "Playfair Display", serif;
+}
+
+.subtitle {
+  opacity: 0.9;
+}
+
+.game-board {
+  display: grid;
+  grid-template-columns: repeat(4, 80px);
+  gap: 15px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+/* Cards */
+.card {
+  width: 80px;
+  height: 80px;
+  background: rgba(255,255,255,0.25);
+  border-radius: 12px;
+  font-size: 2.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+.card.flipped {
+  background: white;
+  color: #ff4d6d;
+}
+
+/* Hint */
+.hint-text {
+  margin-top: 18px;
+  font-size: 0.95rem;
+  opacity: 0.85;
+  font-style: italic;
+}
+
+/* Win message */
+.message {
+  margin-top: 25px;
+  font-size: 1.4rem;
+  z-index: 2;
+  position: relative;
+}
+
+/* ❤️ Big Heart Animation */
+.big-heart {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0);
+  font-size: 6rem;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Grow animation */
+.big-heart.show {
+  animation: heartGrow 0.8s ease-out forwards,
+             heartBeat 1.2s infinite ease-in-out 0.8s;
+}
+
+@keyframes heartGrow {
+  from {
+    transform: translate(-50%, -50%) scale(0);
+    opacity: 0;
+  }
+  to {
+    transform: translate(-50%, -50%) scale(3);
+    opacity: 1;
+  }
+}
+
+@keyframes heartBeat {
+  0%   { transform: translate(-50%, -50%) scale(3); }
+  50%  { transform: translate(-50%, -50%) scale(3.3); }
+  100% { transform: translate(-50%, -50%) scale(3); }
+}
